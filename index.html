@@ -1,0 +1,1454 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rohit Mudigoudar | Portfolio - Information Science Engineer</title>
+  <meta name="description"
+    content="Portfolio of Rohit Mudigoudar, an Information Science Engineering student specializing in Java, Python, Web Development, and Databases. Looking for internship opportunities.">
+  <meta name="keywords"
+    content="Rohit Mudigoudar, Portfolio, Information Science Engineer, Software Developer, Java, Python, Web Developer, Intern">
+
+  <!-- Favicon icon -->
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              emerald: '#10b981',
+              cyan: '#06b6d4',
+              accent: '#38bdf8',
+              bgDark: '#080d1a',
+              cardDark: '#0e172a',
+              cardBorder: '#1e293b'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace']
+          },
+          animation: {
+            'blob': 'blob 7s infinite',
+            'float': 'float 4s ease-in-out infinite',
+            'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite'
+          },
+          keyframes: {
+            blob: {
+              '0%': { transform: 'translate(0px, 0px) scale(1)' },
+              '33%': { transform: 'translate(30px, -40px) scale(1.1)' },
+              '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+              '100%': { transform: 'translate(0px, 0px) scale(1)' }
+            },
+            float: {
+              '0%, 100%': { transform: 'translateY(0)' },
+              '50%': { transform: 'translateY(-10px)' }
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body
+  class="bg-[#080d1a] text-slate-200 font-sans selection:bg-emerald-500/30 selection:text-emerald-300 antialiased overflow-x-hidden relative">
+
+  <!-- Ambient Glow Effects in Background -->
+  <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+    <div class="absolute -top-40 -left-40 w-96 h-96 bg-emerald-500/15 rounded-full blur-3xl animate-blob"></div>
+    <div class="absolute top-1/3 -right-40 w-96 h-96 bg-cyan-500/15 rounded-full blur-3xl animate-blob"
+      style="animation-delay: 2s;"></div>
+    <div class="absolute bottom-20 left-1/3 w-96 h-96 bg-blue-600/10 rounded-full blur-3xl animate-blob"
+      style="animation-delay: 4s;"></div>
+    <!-- Grid Overlay Pattern -->
+    <div
+      class="absolute inset-0 bg-[linear-gradient(to_right,#1e293b15_1px,transparent_1px),linear-gradient(to_bottom,#1e293b15_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)]">
+    </div>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header
+    class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 backdrop-blur-md bg-[#080d1a]/80 border-b border-slate-800/60"
+    id="navbar">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Logo / Name -->
+      <a href="#hero" class="group flex items-center gap-3">
+        <div
+          class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-400 to-cyan-500 p-[2px] transition-transform duration-300 group-hover:scale-105 shadow-md shadow-emerald-500/10">
+          <div class="w-full h-full bg-white rounded-[10px] flex items-center justify-center overflow-hidden p-0.5">
+            <img src="assets/alvas-logo.jpg" alt="Alva's Education Foundation" class="w-full h-full object-contain">
+          </div>
+        </div>
+        <div>
+          <span class="font-bold text-lg text-slate-100 group-hover:text-emerald-400 transition-colors">Rohit
+            Mudigoudar</span>
+          <span class="block text-xs font-mono text-slate-400">B.E. ISE &bull; Developer</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav
+        class="hidden md:flex items-center gap-1 bg-slate-900/60 p-1.5 rounded-full border border-slate-800/80 backdrop-blur-lg">
+        <a href="#about"
+          class="nav-link px-4 py-1.5 text-sm font-medium rounded-full text-slate-300 hover:text-white hover:bg-slate-800 transition-all">About</a>
+        <a href="#skills"
+          class="nav-link px-4 py-1.5 text-sm font-medium rounded-full text-slate-300 hover:text-white hover:bg-slate-800 transition-all">Skills</a>
+        <a href="#projects"
+          class="nav-link px-4 py-1.5 text-sm font-medium rounded-full text-slate-300 hover:text-white hover:bg-slate-800 transition-all">Projects</a>
+        <a href="#education"
+          class="nav-link px-4 py-1.5 text-sm font-medium rounded-full text-slate-300 hover:text-white hover:bg-slate-800 transition-all">Education</a>
+        <a href="#certifications"
+          class="nav-link px-4 py-1.5 text-sm font-medium rounded-full text-slate-300 hover:text-white hover:bg-slate-800 transition-all">Certifications</a>
+        <a href="#contact"
+          class="nav-link px-4 py-1.5 text-sm font-medium rounded-full text-slate-300 hover:text-white hover:bg-slate-800 transition-all">Contact</a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="hidden md:flex items-center gap-3">
+        <button id="resumeModalBtn"
+          class="px-4 py-2 text-sm font-medium text-slate-200 border border-slate-700 hover:border-emerald-500/60 rounded-xl hover:bg-slate-800/60 transition-all flex items-center gap-2">
+          <i data-lucide="file-text" class="w-4 h-4 text-emerald-400"></i>
+          <span>Resume</span>
+        </button>
+        <a href="#contact"
+          class="relative group px-5 py-2 text-sm font-semibold rounded-xl text-[#080d1a] bg-gradient-to-r from-emerald-400 to-cyan-400 hover:shadow-lg hover:shadow-emerald-500/25 transition-all flex items-center gap-2">
+          <span>Hire Me</span>
+          <i data-lucide="arrow-right" class="w-4 h-4 transition-transform group-hover:translate-x-1"></i>
+        </a>
+      </div>
+
+      <!-- Mobile Hamburger Button -->
+      <button id="mobileMenuBtn" aria-label="Toggle navigation menu"
+        class="md:hidden p-2 text-slate-400 hover:text-white hover:bg-slate-800 rounded-lg">
+        <i data-lucide="menu" id="menuIcon" class="w-6 h-6"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu"
+      class="hidden md:hidden bg-[#080d1a]/95 border-b border-slate-800 px-6 py-6 space-y-4 backdrop-blur-xl">
+      <a href="#about"
+        class="mobile-nav-link block text-base font-medium text-slate-300 hover:text-emerald-400">About</a>
+      <a href="#skills"
+        class="mobile-nav-link block text-base font-medium text-slate-300 hover:text-emerald-400">Skills</a>
+      <a href="#projects"
+        class="mobile-nav-link block text-base font-medium text-slate-300 hover:text-emerald-400">Projects</a>
+      <a href="#education"
+        class="mobile-nav-link block text-base font-medium text-slate-300 hover:text-emerald-400">Education</a>
+      <a href="#certifications"
+        class="mobile-nav-link block text-base font-medium text-slate-300 hover:text-emerald-400">Certifications</a>
+      <a href="#contact"
+        class="mobile-nav-link block text-base font-medium text-slate-300 hover:text-emerald-400">Contact</a>
+      <div class="pt-4 border-t border-slate-800 flex flex-col gap-3">
+        <button id="mobileResumeModalBtn"
+          class="w-full py-2.5 text-center text-sm font-medium text-slate-200 border border-slate-700 rounded-xl flex items-center justify-center gap-2">
+          <i data-lucide="file-text" class="w-4 h-4 text-emerald-400"></i> View Resume
+        </button>
+        <a href="#contact"
+          class="mobile-nav-link w-full py-2.5 text-center text-sm font-semibold rounded-xl text-[#080d1a] bg-gradient-to-r from-emerald-400 to-cyan-400 flex items-center justify-center gap-2">
+          Hire Me <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="relative z-10 pt-24">
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="min-h-[calc(100vh-6rem)] flex items-center justify-center px-4 sm:px-6 lg:px-8 py-16">
+      <div class="max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+        <!-- Left Column: Introduction -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+
+          <!-- Availability Badge -->
+          <div
+            class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs sm:text-sm font-mono tracking-wide">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+            <span>Actively Seeking Internship Opportunities</span>
+          </div>
+
+          <!-- Main Headline -->
+          <div class="space-y-2">
+            <h2 class="text-sm sm:text-base font-mono text-slate-400 tracking-wider uppercase">Hello, I'm</h2>
+            <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-tight">
+              Rohit <span
+                class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-400">Mudigoudar</span>
+            </h1>
+            <div
+              class="h-10 text-xl sm:text-2xl font-mono text-slate-300 font-semibold flex items-center justify-center lg:justify-start gap-2">
+              <span class="text-emerald-400">&gt;</span>
+              <span id="typedText"></span>
+              <span class="inline-block w-2.5 h-6 bg-emerald-400 animate-pulse"></span>
+            </div>
+          </div>
+
+          <!-- Bio / Summary -->
+          <p class="text-base sm:text-lg text-slate-400 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            Information Science Engineering student at <span class="text-slate-200 font-medium">Alva’s Institute of
+              Engineering and Technology</span> (5th Sem, CGPA: 7.67). Strong fundamentals in <span
+              class="text-emerald-400 font-medium">Java, Python, C, C++, Web Development, and Databases</span>. Driven
+            to build scalable applications and solve real-world engineering challenges.
+          </p>
+
+          <!-- Quick Stats Pills -->
+          <div class="grid grid-cols-3 gap-3 pt-2 max-w-lg mx-auto lg:mx-0">
+            <div class="p-3 rounded-xl bg-slate-900/60 border border-slate-800 text-center">
+              <div class="text-xl sm:text-2xl font-bold font-mono text-emerald-400">7.67</div>
+              <div class="text-xs text-slate-400 mt-0.5">B.E. CGPA</div>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-900/60 border border-slate-800 text-center">
+              <div class="text-xl sm:text-2xl font-bold font-mono text-cyan-400">3+</div>
+              <div class="text-xs text-slate-400 mt-0.5">Certifications</div>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-900/60 border border-slate-800 text-center">
+              <div class="text-xl sm:text-2xl font-bold font-mono text-teal-400">2026</div>
+              <div class="text-xs text-slate-400 mt-0.5">Intern Ready</div>
+            </div>
+          </div>
+
+          <!-- CTAs -->
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-4">
+            <a href="#projects"
+              class="px-6 py-3 rounded-xl font-semibold text-slate-900 bg-gradient-to-r from-emerald-400 to-cyan-400 hover:shadow-lg hover:shadow-emerald-500/20 transition-all flex items-center gap-2">
+              <i data-lucide="code-2" class="w-5 h-5"></i>
+              <span>Explore Projects</span>
+            </a>
+            <button id="heroResumeBtn"
+              class="px-6 py-3 rounded-xl font-semibold text-slate-200 bg-slate-800/80 hover:bg-slate-700 border border-slate-700 hover:border-emerald-500/50 transition-all flex items-center gap-2">
+              <i data-lucide="download" class="w-5 h-5 text-emerald-400"></i>
+              <span>Resume PDF</span>
+            </button>
+            <a href="#contact"
+              class="px-6 py-3 rounded-xl font-semibold text-slate-300 hover:text-white hover:bg-slate-800/50 transition-all flex items-center gap-2 border border-transparent hover:border-slate-700">
+              <i data-lucide="mail" class="w-5 h-5 text-cyan-400"></i>
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <!-- Social Links -->
+          <div class="pt-2 flex items-center justify-center lg:justify-start gap-5 text-slate-400">
+            <span class="text-xs font-mono uppercase tracking-wider text-slate-500">Find me on:</span>
+            <a href="https://github.com/rohitbmudigoudar-maker" target="_blank" rel="noopener noreferrer"
+              class="p-2 rounded-lg bg-slate-900/80 border border-slate-800 hover:border-emerald-500/60 hover:text-emerald-400 transition-all"
+              title="GitHub">
+              <i data-lucide="github" class="w-5 h-5"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/rohitbmudigoudar" target="_blank" rel="noopener noreferrer"
+              class="p-2 rounded-lg bg-slate-900/80 border border-slate-800 hover:border-cyan-500/60 hover:text-cyan-400 transition-all"
+              title="LinkedIn">
+              <i data-lucide="linkedin" class="w-5 h-5"></i>
+            </a>
+            <a href="mailto:rohitbmudigoudar@gmail.com"
+              class="p-2 rounded-lg bg-slate-900/80 border border-slate-800 hover:border-emerald-500/60 hover:text-emerald-400 transition-all"
+              title="Email">
+              <i data-lucide="mail" class="w-5 h-5"></i>
+            </a>
+            <a href="tel:+916360508638"
+              class="p-2 rounded-lg bg-slate-900/80 border border-slate-800 hover:border-cyan-500/60 hover:text-cyan-400 transition-all"
+              title="Phone">
+              <i data-lucide="phone" class="w-5 h-5"></i>
+            </a>
+          </div>
+
+        </div>
+
+        <!-- Right Column: Interactive Profile Card -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-full max-w-md">
+
+            <!-- Glowing border background -->
+            <div
+              class="absolute -inset-1 bg-gradient-to-r from-emerald-500 via-teal-500 to-cyan-500 rounded-3xl blur-lg opacity-40 group-hover:opacity-100 transition duration-1000 group-hover:duration-200">
+            </div>
+
+            <!-- Card Body -->
+            <div class="relative rounded-2xl bg-[#0e172a] border border-slate-800 p-6 shadow-2xl space-y-6">
+
+              <!-- Card Header -->
+              <div class="flex items-center justify-between pb-4 border-b border-slate-800/80">
+                <div class="flex items-center gap-2">
+                  <div class="w-3 h-3 rounded-full bg-red-500/80"></div>
+                  <div class="w-3 h-3 rounded-full bg-yellow-500/80"></div>
+                  <div class="w-3 h-3 rounded-full bg-emerald-500/80"></div>
+                </div>
+                <span class="font-mono text-xs text-slate-400">developer_profile.json</span>
+              </div>
+
+              <!-- Avatar / Badge Center -->
+              <div class="flex flex-col items-center text-center space-y-4">
+                <div class="relative">
+                  <div
+                    class="w-32 h-32 rounded-2xl bg-gradient-to-tr from-emerald-500/40 via-slate-800 to-cyan-500/40 border-2 border-emerald-500/50 p-1 flex items-center justify-center shadow-lg shadow-emerald-500/10">
+                    <img src="assets/rohit-photo.jpg" alt="Rohit Mudigoudar"
+                      class="w-full h-full rounded-xl object-cover object-center">
+                  </div>
+                  <!-- Floating mini badges -->
+                  <div
+                    class="absolute -top-2 -right-2 bg-slate-900 border border-emerald-500/60 text-emerald-400 text-[10px] font-mono px-2 py-0.5 rounded-full shadow-lg">
+                    Java
+                  </div>
+                  <div
+                    class="absolute -bottom-2 -left-2 bg-slate-900 border border-cyan-500/60 text-cyan-400 text-[10px] font-mono px-2 py-0.5 rounded-full shadow-lg">
+                    Python
+                  </div>
+                </div>
+
+                <div>
+                  <h3 class="text-xl font-bold text-white">Rohit Mudigoudar</h3>
+                  <p class="text-xs font-mono text-emerald-400 mt-1">Information Science Engineering</p>
+                  <p class="text-xs text-slate-400 mt-0.5">Alva’s Institute of Engineering & Technology</p>
+                </div>
+              </div>
+
+              <!-- Code Snippet Box -->
+              <div
+                class="bg-[#080d1a] rounded-xl p-4 font-mono text-xs text-slate-300 space-y-1.5 border border-slate-800/80">
+                <div><span class="text-purple-400">const</span> <span class="text-cyan-300">candidate</span> = {</div>
+                <div class="pl-4"><span class="text-slate-400">status:</span> <span class="text-emerald-300">"Ready for
+                    Internship"</span>,</div>
+                <div class="pl-4"><span class="text-slate-400">role:</span> <span class="text-emerald-300">"Software
+                    Engineer Intern"</span>,</div>
+                <div class="pl-4"><span class="text-slate-400">interests:</span> [<span
+                    class="text-amber-300">"Web"</span>, <span class="text-amber-300">"Backend"</span>, <span
+                    class="text-amber-300">"Databases"</span>],</div>
+                <div class="pl-4"><span class="text-slate-400">location:</span> <span
+                    class="text-emerald-300">"Karnataka, India"</span>,</div>
+                <div class="pl-4"><span class="text-slate-400">quickContact:</span> <span
+                    class="text-cyan-400">"rohitbmudigoudar@gmail.com"</span></div>
+                <div>};</div>
+              </div>
+
+              <!-- Quick Action Row inside card -->
+              <div class="grid grid-cols-2 gap-3 pt-1">
+                <a href="https://www.linkedin.com/in/rohitbmudigoudar" target="_blank" rel="noopener noreferrer"
+                  class="w-full py-2 px-3 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-200 flex items-center justify-center gap-2 border border-slate-700 transition-colors">
+                  <i data-lucide="linkedin" class="w-3.5 h-3.5 text-cyan-400"></i>
+                  <span>LinkedIn</span>
+                </a>
+                <a href="https://github.com/rohitbmudigoudar-maker" target="_blank" rel="noopener noreferrer"
+                  class="w-full py-2 px-3 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-200 flex items-center justify-center gap-2 border border-slate-700 transition-colors">
+                  <i data-lucide="github" class="w-3.5 h-3.5 text-emerald-400"></i>
+                  <span>GitHub</span>
+                </a>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-20 px-4 sm:px-6 lg:px-8 border-t border-slate-800/60">
+      <div class="max-w-6xl mx-auto space-y-12">
+
+        <!-- Section Header -->
+        <div class="text-center space-y-2">
+          <div class="inline-flex items-center gap-2 text-emerald-400 font-mono text-xs uppercase tracking-wider">
+            <i data-lucide="user" class="w-4 h-4"></i> About Me
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Engineering with Passion & Precision</h2>
+          <p class="text-slate-400 max-w-xl mx-auto text-sm sm:text-base">An overview of my academic journey, technical
+            mindset, and career goals.</p>
+        </div>
+
+        <!-- About Content Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+          <!-- Left: Career Objective & Story -->
+          <div class="lg:col-span-7 space-y-6 bg-slate-900/40 border border-slate-800/80 rounded-2xl p-6 sm:p-8">
+            <h3 class="text-xl font-bold text-white flex items-center gap-3">
+              <span class="p-2 rounded-lg bg-emerald-500/10 text-emerald-400"><i data-lucide="target"
+                  class="w-5 h-5"></i></span>
+              Career Objective
+            </h3>
+            <p class="text-slate-300 leading-relaxed text-sm sm:text-base">
+              Motivated <strong class="text-white">Information Science Engineering student</strong> pursuing a B.E.
+              degree in the 5th semester, with a strong foundation in <span class="text-emerald-400 font-medium">Java,
+                Python, C, C++, Web Development, Databases, and Core Computer Science concepts</span>.
+            </p>
+            <p class="text-slate-400 leading-relaxed text-sm sm:text-base">
+              Looking for an <strong class="text-slate-200">internship</strong> to enhance technical and problem-solving
+              abilities while gaining practical experience and contributing to real-world software development projects.
+              I thrive in collaborative team environments and take pride in writing clean, structured, and efficient
+              code.
+            </p>
+
+            <!-- Highlights list -->
+            <div class="pt-4 grid grid-cols-1 sm:grid-cols-2 gap-4 border-t border-slate-800">
+              <div class="flex items-start gap-3">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-400 shrink-0 mt-0.5"></i>
+                <div class="text-xs sm:text-sm text-slate-300">
+                  <span class="font-semibold text-white block">Strong CS Foundations</span>
+                  Algorithms, Data Structures & OS
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-400 shrink-0 mt-0.5"></i>
+                <div class="text-xs sm:text-sm text-slate-300">
+                  <span class="font-semibold text-white block">Relational & NoSQL DBs</span>
+                  MySQL, Schema Design, Data Modeling
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-400 shrink-0 mt-0.5"></i>
+                <div class="text-xs sm:text-sm text-slate-300">
+                  <span class="font-semibold text-white block">Full-Stack Exploration</span>
+                  HTML, CSS, JS with backend logic
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-400 shrink-0 mt-0.5"></i>
+                <div class="text-xs sm:text-sm text-slate-300">
+                  <span class="font-semibold text-white block">Teamwork & Communication</span>
+                  Active in seminars & presentations
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Key Info & Quick Bio Cards -->
+          <div class="lg:col-span-5 space-y-4">
+
+            <div
+              class="p-6 rounded-2xl bg-gradient-to-br from-slate-900 to-slate-900/60 border border-slate-800 space-y-4">
+              <h4 class="font-semibold text-white text-base flex items-center gap-2">
+                <i data-lucide="map-pin" class="w-4 h-4 text-cyan-400"></i> Contact & Location
+              </h4>
+
+              <div class="space-y-3 text-sm">
+                <div class="flex items-center justify-between pb-2 border-b border-slate-800/80">
+                  <span class="text-slate-400">Location</span>
+                  <span class="text-slate-200 font-medium">Mijar, Karnataka - 574225</span>
+                </div>
+                <div class="flex items-center justify-between pb-2 border-b border-slate-800/80">
+                  <span class="text-slate-400">Email</span>
+                  <a href="mailto:rohitbmudigoudar@gmail.com"
+                    class="text-emerald-400 hover:underline font-mono text-xs sm:text-sm">rohitbmudigoudar@gmail.com</a>
+                </div>
+                <div class="flex items-center justify-between pb-2 border-b border-slate-800/80">
+                  <span class="text-slate-400">Phone</span>
+                  <a href="tel:+916360508638" class="text-cyan-400 hover:underline font-mono">+91 6360508638</a>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="text-slate-400">Language</span>
+                  <span class="text-slate-200">English, Kannada, Hindi</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Recruiter Callout card -->
+            <div
+              class="p-6 rounded-2xl bg-gradient-to-r from-emerald-500/10 to-cyan-500/10 border border-emerald-500/30 space-y-3">
+              <div class="flex items-center gap-3 text-emerald-400 font-semibold text-sm">
+                <i data-lucide="briefcase" class="w-5 h-5"></i>
+                <span>Why Hire Me For An Internship?</span>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                I bring high energy, disciplined work ethic, rapid learning ability, and hands-on coding practice. Ready
+                to join immediately for software engineering, web development, or data roles.
+              </p>
+              <div class="pt-1">
+                <a href="#contact"
+                  class="inline-flex items-center gap-2 text-xs font-semibold text-emerald-400 hover:text-emerald-300">
+                  Let's discuss internship opportunities &rarr;
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="py-20 px-4 sm:px-6 lg:px-8 border-t border-slate-800/60 bg-slate-900/20">
+      <div class="max-w-6xl mx-auto space-y-12">
+
+        <!-- Header -->
+        <div class="text-center space-y-2">
+          <div class="inline-flex items-center gap-2 text-emerald-400 font-mono text-xs uppercase tracking-wider">
+            <i data-lucide="cpu" class="w-4 h-4"></i> Technical Capabilities
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Skills & Technologies</h2>
+          <p class="text-slate-400 max-w-xl mx-auto text-sm sm:text-base">Comprehensive toolkit spanning backend
+            programming, web technologies, and database architecture.</p>
+        </div>
+
+        <!-- Skills Category Tabs / Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+          <!-- Category 1: Programming Languages -->
+          <div
+            class="group p-6 rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-emerald-500/50 hover:shadow-xl hover:shadow-emerald-500/5 transition-all duration-300">
+            <div
+              class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+              <i data-lucide="code" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">Programming Languages</h3>
+            <p class="text-xs text-slate-400 mb-4">Core languages used for algorithmic problem solving and software
+              development.</p>
+            <div class="space-y-3 font-mono text-xs">
+              <div>
+                <div class="flex justify-between text-slate-300 mb-1">
+                  <span class="font-semibold text-emerald-300">Java</span>
+                  <span class="text-slate-400">Advanced / OOP</span>
+                </div>
+                <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                  <div class="h-full bg-emerald-400 rounded-full w-[85%]"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-slate-300 mb-1">
+                  <span class="font-semibold text-emerald-300">Python</span>
+                  <span class="text-slate-400">Data & Scripting</span>
+                </div>
+                <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                  <div class="h-full bg-emerald-400 rounded-full w-[80%]"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-slate-300 mb-1">
+                  <span class="font-semibold text-emerald-300">C & C++</span>
+                  <span class="text-slate-400">DSA & Systems</span>
+                </div>
+                <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                  <div class="h-full bg-emerald-400 rounded-full w-[78%]"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 2: Web Technologies -->
+          <div
+            class="group p-6 rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-cyan-500/50 hover:shadow-xl hover:shadow-cyan-500/5 transition-all duration-300">
+            <div
+              class="w-12 h-12 rounded-xl bg-cyan-500/10 text-cyan-400 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+              <i data-lucide="globe" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">Web Technologies</h3>
+            <p class="text-xs text-slate-400 mb-4">Building responsive, accessible, and dynamic user interfaces on the
+              modern web.</p>
+            <div class="space-y-3 font-mono text-xs">
+              <div>
+                <div class="flex justify-between text-slate-300 mb-1">
+                  <span class="font-semibold text-cyan-300">HTML5</span>
+                  <span class="text-slate-400">Semantic & SEO</span>
+                </div>
+                <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                  <div class="h-full bg-cyan-400 rounded-full w-[90%]"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-slate-300 mb-1">
+                  <span class="font-semibold text-cyan-300">CSS3 / Tailwind</span>
+                  <span class="text-slate-400">Modern Flex/Grid</span>
+                </div>
+                <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                  <div class="h-full bg-cyan-400 rounded-full w-[85%]"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-slate-300 mb-1">
+                  <span class="font-semibold text-cyan-300">JavaScript (ES6+)</span>
+                  <span class="text-slate-400">DOM & Async</span>
+                </div>
+                <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                  <div class="h-full bg-cyan-400 rounded-full w-[80%]"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 3: Databases & Storage -->
+          <div
+            class="group p-6 rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-teal-500/50 hover:shadow-xl hover:shadow-teal-500/5 transition-all duration-300">
+            <div
+              class="w-12 h-12 rounded-xl bg-teal-500/10 text-teal-400 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+              <i data-lucide="database" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">Databases & DBMS</h3>
+            <p class="text-xs text-slate-400 mb-4">Relational schema design, querying, optimization, and NoSQL
+              fundamentals.</p>
+            <div class="space-y-3 font-mono text-xs">
+              <div>
+                <div class="flex justify-between text-slate-300 mb-1">
+                  <span class="font-semibold text-teal-300">MySQL</span>
+                  <span class="text-slate-400">Relational & Joins</span>
+                </div>
+                <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                  <div class="h-full bg-teal-400 rounded-full w-[85%]"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-slate-300 mb-1">
+                  <span class="font-semibold text-teal-300">NoSQL Databases</span>
+                  <span class="text-slate-400">Document Stores</span>
+                </div>
+                <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                  <div class="h-full bg-teal-400 rounded-full w-[78%]"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-slate-300 mb-1">
+                  <span class="font-semibold text-teal-300">Schema Design</span>
+                  <span class="text-slate-400">Normalization & ER</span>
+                </div>
+                <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                  <div class="h-full bg-teal-400 rounded-full w-[82%]"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 4: Tools & Core CS -->
+          <div
+            class="group p-6 rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-emerald-500/50 hover:shadow-xl hover:shadow-emerald-500/5 transition-all duration-300">
+            <div
+              class="w-12 h-12 rounded-xl bg-purple-500/10 text-purple-400 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+              <i data-lucide="layers" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">Tools & Core CS</h3>
+            <p class="text-xs text-slate-400 mb-4">Development workflow tools and foundational computer science pillars.
+            </p>
+            <div class="space-y-3 font-mono text-xs">
+              <div>
+                <div class="flex justify-between text-slate-300 mb-1">
+                  <span class="font-semibold text-purple-300">Git & GitHub</span>
+                  <span class="text-slate-400">Version Control</span>
+                </div>
+                <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                  <div class="h-full bg-purple-400 rounded-full w-[85%]"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-slate-300 mb-1">
+                  <span class="font-semibold text-purple-300">VS Code</span>
+                  <span class="text-slate-400">IDE & Extensions</span>
+                </div>
+                <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                  <div class="h-full bg-purple-400 rounded-full w-[90%]"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-slate-300 mb-1">
+                  <span class="font-semibold text-purple-300">DSA & OS Concepts</span>
+                  <span class="text-slate-400">Certified Coursera</span>
+                </div>
+                <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                  <div class="h-full bg-purple-400 rounded-full w-[80%]"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Professional Core Competencies Badges -->
+        <div
+          class="p-6 rounded-2xl bg-slate-900/40 border border-slate-800 flex flex-wrap items-center justify-center gap-3">
+          <span class="text-xs font-mono uppercase text-slate-400 font-semibold px-2">Key Competencies:</span>
+          <span
+            class="px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs text-slate-200 flex items-center gap-1.5">
+            <i data-lucide="check" class="w-3.5 h-3.5 text-emerald-400"></i> Problem Solving
+          </span>
+          <span
+            class="px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs text-slate-200 flex items-center gap-1.5">
+            <i data-lucide="check" class="w-3.5 h-3.5 text-emerald-400"></i> Object-Oriented Programming (OOP)
+          </span>
+          <span
+            class="px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs text-slate-200 flex items-center gap-1.5">
+            <i data-lucide="check" class="w-3.5 h-3.5 text-emerald-400"></i> Relational & NoSQL Architecture
+          </span>
+          <span
+            class="px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs text-slate-200 flex items-center gap-1.5">
+            <i data-lucide="check" class="w-3.5 h-3.5 text-emerald-400"></i> Team Collaboration & Presentations
+          </span>
+          <span
+            class="px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs text-slate-200 flex items-center gap-1.5">
+            <i data-lucide="check" class="w-3.5 h-3.5 text-emerald-400"></i> Responsive Web Layouts
+          </span>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="py-20 px-4 sm:px-6 lg:px-8 border-t border-slate-800/60">
+      <div class="max-w-6xl mx-auto space-y-12">
+
+        <!-- Header -->
+        <div class="text-center space-y-2">
+          <div class="inline-flex items-center gap-2 text-emerald-400 font-mono text-xs uppercase tracking-wider">
+            <i data-lucide="folder-git-2" class="w-4 h-4"></i> Featured Work
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Projects I've Built</h2>
+          <p class="text-slate-400 max-w-xl mx-auto text-sm sm:text-base">Hands-on applications showcasing web
+            development, database architecture, and software design.</p>
+        </div>
+
+        <!-- Project Cards Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+          <!-- Project 1: Amazon Clone Website -->
+          <div
+            class="group relative rounded-3xl bg-slate-900/60 border border-slate-800 hover:border-emerald-500/50 transition-all duration-300 overflow-hidden flex flex-col justify-between">
+            <div class="p-6 sm:p-8 space-y-6">
+
+              <!-- Project Meta -->
+              <div class="flex items-center justify-between">
+                <span
+                  class="px-3 py-1 rounded-full text-xs font-mono bg-emerald-500/10 border border-emerald-500/30 text-emerald-400">
+                  Featured Project &bull; 2026
+                </span>
+                <div class="flex items-center gap-3">
+                  <a href="https://github.com/rohitbmudigoudar-maker" target="_blank" rel="noopener noreferrer"
+                    class="p-2 rounded-lg bg-slate-800/80 text-slate-300 hover:text-white hover:bg-slate-700 transition-colors"
+                    title="View Code on GitHub">
+                    <i data-lucide="github" class="w-5 h-5"></i>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Title & Tagline -->
+              <div>
+                <h3
+                  class="text-2xl font-bold text-white group-hover:text-emerald-400 transition-colors flex items-center gap-2">
+                  Amazon Clone Website
+                  <i data-lucide="external-link"
+                    class="w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                </h3>
+                <p class="text-slate-400 text-sm mt-2 leading-relaxed">
+                  Developed an interactive, modern, and fully responsive e-commerce web platform inspired by Amazon's
+                  storefront interface.
+                </p>
+              </div>
+
+              <!-- Key Achievements / Highlights -->
+              <div class="space-y-2 text-xs sm:text-sm text-slate-300">
+                <div class="flex items-start gap-2.5">
+                  <i data-lucide="chevron-right" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
+                  <span>Designed high-fidelity product showcase grids, dynamic navigation bars, and search bar
+                    filtering.</span>
+                </div>
+                <div class="flex items-start gap-2.5">
+                  <i data-lucide="chevron-right" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
+                  <span>Implemented interactive UI components including cart quantity counters, dropdown filters, and
+                    carousel-like product viewports.</span>
+                </div>
+                <div class="flex items-start gap-2.5">
+                  <i data-lucide="chevron-right" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
+                  <span>Ensured cross-browser compatibility and optimized mobile responsiveness using clean HTML5
+                    semantics and modular CSS.</span>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Footer / Tech Stack Tags -->
+            <div class="p-6 sm:p-8 pt-0 border-t border-slate-800/60 mt-4">
+              <div class="flex flex-wrap items-center gap-2 pt-4">
+                <span class="px-2.5 py-1 rounded-md bg-slate-800 text-xs font-mono text-emerald-300">HTML5</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-800 text-xs font-mono text-cyan-300">CSS3</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-800 text-xs font-mono text-amber-300">JavaScript</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-800 text-xs font-mono text-slate-300">Responsive UI</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: Hospital Management System -->
+          <div
+            class="group relative rounded-3xl bg-slate-900/60 border border-slate-800 hover:border-cyan-500/50 transition-all duration-300 overflow-hidden flex flex-col justify-between">
+            <div class="p-6 sm:p-8 space-y-6">
+
+              <!-- Project Meta -->
+              <div class="flex items-center justify-between">
+                <span
+                  class="px-3 py-1 rounded-full text-xs font-mono bg-cyan-500/10 border border-cyan-500/30 text-cyan-400">
+                  Database & Backend &bull; 2025
+                </span>
+                <div class="flex items-center gap-3">
+                  <a href="https://github.com/rohitbmudigoudar-maker" target="_blank" rel="noopener noreferrer"
+                    class="p-2 rounded-lg bg-slate-800/80 text-slate-300 hover:text-white hover:bg-slate-700 transition-colors"
+                    title="View Code on GitHub">
+                    <i data-lucide="github" class="w-5 h-5"></i>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Title & Tagline -->
+              <div>
+                <h3
+                  class="text-2xl font-bold text-white group-hover:text-cyan-400 transition-colors flex items-center gap-2">
+                  Hospital Management System
+                  <i data-lucide="external-link"
+                    class="w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                </h3>
+                <p class="text-slate-400 text-sm mt-2 leading-relaxed">
+                  Architected a comprehensive database management system designed to streamline and organize clinical
+                  records, doctor consultations, and hospital operations.
+                </p>
+              </div>
+
+              <!-- Key Achievements / Highlights -->
+              <div class="space-y-2 text-xs sm:text-sm text-slate-300">
+                <div class="flex items-start gap-2.5">
+                  <i data-lucide="chevron-right" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i>
+                  <span>Engineered relational schema and integrated NoSQL concepts to manage patient records, doctor
+                    allocations, and appointment schedules.</span>
+                </div>
+                <div class="flex items-start gap-2.5">
+                  <i data-lucide="chevron-right" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i>
+                  <span>Implemented relational integrity rules, optimized queries for fast indexing of patient history,
+                    and minimized redundant data.</span>
+                </div>
+                <div class="flex items-start gap-2.5">
+                  <i data-lucide="chevron-right" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i>
+                  <span>Delivered role-based access logic for administrative staff, medical officers, and billing
+                    departments.</span>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Footer / Tech Stack Tags -->
+            <div class="p-6 sm:p-8 pt-0 border-t border-slate-800/60 mt-4">
+              <div class="flex flex-wrap items-center gap-2 pt-4">
+                <span class="px-2.5 py-1 rounded-md bg-slate-800 text-xs font-mono text-cyan-300">DBMS</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-800 text-xs font-mono text-teal-300">NoSQL Databases</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-800 text-xs font-mono text-indigo-300">MySQL</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-800 text-xs font-mono text-slate-300">Schema Design</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Academic Projects Banner -->
+        <div
+          class="p-6 rounded-2xl bg-slate-900/40 border border-slate-800 flex flex-col md:flex-row items-center justify-between gap-4">
+          <div class="flex items-center gap-4 text-center md:text-left">
+            <div class="p-3 rounded-xl bg-emerald-500/10 text-emerald-400 shrink-0 hidden sm:block">
+              <i data-lucide="git-branch" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h4 class="text-base font-bold text-white">More Projects on GitHub</h4>
+              <p class="text-xs sm:text-sm text-slate-400">Explore coursework repositories, algorithms implementations
+                in Java/C++, and frontend experiments.</p>
+            </div>
+          </div>
+          <a href="https://github.com/rohitbmudigoudar-maker" target="_blank" rel="noopener noreferrer"
+            class="px-5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-medium text-xs sm:text-sm flex items-center gap-2 border border-slate-700 transition-colors shrink-0">
+            <span>View GitHub Profile</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4 text-emerald-400"></i>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- EDUCATION SECTION -->
+    <section id="education" class="py-20 px-4 sm:px-6 lg:px-8 border-t border-slate-800/60 bg-slate-900/20">
+      <div class="max-w-4xl mx-auto space-y-12">
+
+        <!-- Header -->
+        <div class="text-center space-y-2">
+          <div class="inline-flex items-center gap-2 text-emerald-400 font-mono text-xs uppercase tracking-wider">
+            <i data-lucide="graduation-cap" class="w-4 h-4"></i> Academic Milestones
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Education Timeline</h2>
+          <p class="text-slate-400 max-w-xl mx-auto text-sm sm:text-base">Consistently strong academic performance from
+            high school through engineering degree.</p>
+        </div>
+
+        <!-- Timeline Container -->
+        <div class="relative border-l-2 border-slate-800 ml-4 sm:ml-8 pl-6 sm:pl-8 space-y-10">
+
+          <!-- Milestone 1: Engineering -->
+          <div class="relative group">
+            <!-- Node Marker -->
+            <div
+              class="absolute -left-[35px] sm:-left-[43px] top-1.5 w-6 h-6 rounded-full bg-[#080d1a] border-2 border-emerald-400 flex items-center justify-center group-hover:scale-125 transition-transform shadow-lg shadow-emerald-500/20">
+              <div class="w-2 h-2 rounded-full bg-emerald-400"></div>
+            </div>
+
+            <!-- Content Card -->
+            <div
+              class="p-6 rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-emerald-500/40 transition-all">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span
+                  class="px-3 py-1 rounded-full text-xs font-mono bg-emerald-500/10 text-emerald-400 border border-emerald-500/30">
+                  2024 – Present (5th Semester)
+                </span>
+                <span
+                  class="text-xs font-mono font-bold text-white px-2.5 py-1 rounded-md bg-emerald-500/20 border border-emerald-400/40">
+                  CGPA: 7.67
+                </span>
+              </div>
+              <h3 class="text-xl font-bold text-white">B.E. in Information Science Engineering</h3>
+              <p class="text-sm text-slate-300 font-medium mt-1">Alva’s Institute of Engineering and Technology, Mijar,
+                Karnataka</p>
+              <p class="text-xs text-slate-400 mt-3 leading-relaxed">
+                Key subjects: Data Structures & Algorithms, Object-Oriented Programming (Java/C++), Database Management
+                Systems (DBMS), Operating Systems, Software Engineering, and Computer Networks.
+              </p>
+            </div>
+          </div>
+
+          <!-- Milestone 2: Pre-University (PUC) -->
+          <div class="relative group">
+            <!-- Node Marker -->
+            <div
+              class="absolute -left-[35px] sm:-left-[43px] top-1.5 w-6 h-6 rounded-full bg-[#080d1a] border-2 border-cyan-400 flex items-center justify-center group-hover:scale-125 transition-transform shadow-lg shadow-cyan-500/20">
+              <div class="w-2 h-2 rounded-full bg-cyan-400"></div>
+            </div>
+
+            <!-- Content Card -->
+            <div
+              class="p-6 rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-cyan-500/40 transition-all">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span
+                  class="px-3 py-1 rounded-full text-xs font-mono bg-cyan-500/10 text-cyan-400 border border-cyan-500/30">
+                  Graduated 2024
+                </span>
+                <span
+                  class="text-xs font-mono font-bold text-white px-2.5 py-1 rounded-md bg-cyan-500/20 border border-cyan-400/40">
+                  Score: 89.99%
+                </span>
+              </div>
+              <h3 class="text-xl font-bold text-white">Pre-University Course (PUC)</h3>
+              <p class="text-sm text-slate-300 font-medium mt-1">Oxford PU College, Nagarabetta, Muddebihal, Vijayapura
+              </p>
+              <p class="text-xs text-slate-400 mt-3 leading-relaxed">
+                Strong focus on Mathematics, Physics, Chemistry, and Logic, graduating with distinction and top
+                percentile rankings.
+              </p>
+            </div>
+          </div>
+
+          <!-- Milestone 3: SSLC / 10th -->
+          <div class="relative group">
+            <!-- Node Marker -->
+            <div
+              class="absolute -left-[35px] sm:-left-[43px] top-1.5 w-6 h-6 rounded-full bg-[#080d1a] border-2 border-teal-400 flex items-center justify-center group-hover:scale-125 transition-transform shadow-lg shadow-teal-500/20">
+              <div class="w-2 h-2 rounded-full bg-teal-400"></div>
+            </div>
+
+            <!-- Content Card -->
+            <div
+              class="p-6 rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-teal-500/40 transition-all">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span
+                  class="px-3 py-1 rounded-full text-xs font-mono bg-teal-500/10 text-teal-400 border border-teal-500/30">
+                  Completed 2022
+                </span>
+                <span
+                  class="text-xs font-mono font-bold text-white px-2.5 py-1 rounded-md bg-teal-500/20 border border-teal-400/40">
+                  Score: 92.8%
+                </span>
+              </div>
+              <h3 class="text-xl font-bold text-white">SSLC / 10th Standard</h3>
+              <p class="text-sm text-slate-300 font-medium mt-1">Shree Jnanakshi Vidyanikethan High School,
+                Erehosahalli, Harihar, Davanagere</p>
+              <p class="text-xs text-slate-400 mt-3 leading-relaxed">
+                Outstanding scholastic achievement with distinction, winning awards in science and academic
+                competitions.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- CERTIFICATIONS & ACHIEVEMENTS -->
+    <section id="certifications" class="py-20 px-4 sm:px-6 lg:px-8 border-t border-slate-800/60">
+      <div class="max-w-6xl mx-auto space-y-12">
+
+        <!-- Header -->
+        <div class="text-center space-y-2">
+          <div class="inline-flex items-center gap-2 text-emerald-400 font-mono text-xs uppercase tracking-wider">
+            <i data-lucide="award" class="w-4 h-4"></i> Continuous Learning
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Certifications & Achievements</h2>
+          <p class="text-slate-400 max-w-xl mx-auto text-sm sm:text-base">Industry-recognized credentials verified
+            through Coursera and university achievements.</p>
+        </div>
+
+        <!-- Certifications 3-Card Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+          <!-- Cert 1 -->
+          <div
+            class="p-6 rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-emerald-500/50 hover:shadow-xl transition-all space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-1 rounded-md bg-emerald-500/10 text-emerald-400 text-xs font-mono">Coursera &bull;
+                2025</span>
+              <i data-lucide="shield-check" class="w-5 h-5 text-emerald-400"></i>
+            </div>
+            <div>
+              <h3 class="text-lg font-bold text-white">Data Structures & Algorithms</h3>
+              <p class="text-xs text-slate-400 mt-1">Mastery of asymptotic complexity (Big-O), trees, graphs, sorting,
+                searching, and algorithmic problem-solving techniques.</p>
+            </div>
+            <div class="pt-2 border-t border-slate-800/80 flex items-center gap-2 text-xs text-slate-300 font-mono">
+              <i data-lucide="check" class="w-3.5 h-3.5 text-emerald-400"></i> Verified Credential
+            </div>
+          </div>
+
+          <!-- Cert 2 -->
+          <div
+            class="p-6 rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-cyan-500/50 hover:shadow-xl transition-all space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-1 rounded-md bg-cyan-500/10 text-cyan-400 text-xs font-mono">Coursera &bull;
+                2025</span>
+              <i data-lucide="shield-check" class="w-5 h-5 text-cyan-400"></i>
+            </div>
+            <div>
+              <h3 class="text-lg font-bold text-white">Operating Systems</h3>
+              <p class="text-xs text-slate-400 mt-1">Deep dive into CPU scheduling, memory management, virtual memory,
+                process synchronization, threading, and file systems.</p>
+            </div>
+            <div class="pt-2 border-t border-slate-800/80 flex items-center gap-2 text-xs text-slate-300 font-mono">
+              <i data-lucide="check" class="w-3.5 h-3.5 text-cyan-400"></i> Verified Credential
+            </div>
+          </div>
+
+          <!-- Cert 3 -->
+          <div
+            class="p-6 rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-teal-500/50 hover:shadow-xl transition-all space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-1 rounded-md bg-teal-500/10 text-teal-400 text-xs font-mono">Coursera &bull;
+                2025</span>
+              <i data-lucide="shield-check" class="w-5 h-5 text-teal-400"></i>
+            </div>
+            <div>
+              <h3 class="text-lg font-bold text-white">Introduction to NoSQL Databases</h3>
+              <p class="text-xs text-slate-400 mt-1">Non-relational data modeling, document stores, key-value databases,
+                scalability patterns, and high-throughput query handling.</p>
+            </div>
+            <div class="pt-2 border-t border-slate-800/80 flex items-center gap-2 text-xs text-slate-300 font-mono">
+              <i data-lucide="check" class="w-3.5 h-3.5 text-teal-400"></i> Verified Credential
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Academic Achievements Box -->
+        <div class="p-6 sm:p-8 rounded-2xl bg-slate-900/40 border border-slate-800 space-y-4">
+          <h3 class="text-lg font-bold text-white flex items-center gap-2">
+            <i data-lucide="trophy" class="w-5 h-5 text-amber-400"></i>
+            Academic Highlights & Involvement
+          </h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-300">
+            <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800/80 space-y-1">
+              <span class="font-semibold text-white block">Academic Project Excellence</span>
+              <p class="text-slate-400">Successfully designed and deployed full academic projects utilizing HTML, CSS,
+                JavaScript, Java, and database architectures.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800/80 space-y-1">
+              <span class="font-semibold text-white block">Team Collaboration & Presentations</span>
+              <p class="text-slate-400">Actively led and participated in team-based engineering project presentations,
+                peer reviews, and technical demonstrations.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- CONTACT SECTION (RECRUITER READY) -->
+    <section id="contact" class="py-20 px-4 sm:px-6 lg:px-8 border-t border-slate-800/60 bg-slate-900/30">
+      <div class="max-w-6xl mx-auto space-y-12">
+
+        <!-- Header -->
+        <div class="text-center space-y-2">
+          <div class="inline-flex items-center gap-2 text-emerald-400 font-mono text-xs uppercase tracking-wider">
+            <i data-lucide="send" class="w-4 h-4"></i> Get In Touch
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Let’s Connect & Collaborate</h2>
+          <p class="text-slate-400 max-w-xl mx-auto text-sm sm:text-base">Interested in hiring me for an internship,
+            collaborating on a project, or just saying hello? Send a message below!</p>
+        </div>
+
+        <!-- Contact Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+
+          <!-- Left: Direct Info Cards & Quick Copy -->
+          <div class="lg:col-span-5 space-y-4">
+
+            <!-- Email Card with Copy button -->
+            <div
+              class="p-5 rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-emerald-500/50 transition-all flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center">
+                  <i data-lucide="mail" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="text-xs text-slate-400">Email Address</div>
+                  <a href="mailto:rohitbmudigoudar@gmail.com"
+                    class="text-sm font-semibold text-white hover:text-emerald-400 transition-colors font-mono">
+                    rohitbmudigoudar@gmail.com
+                  </a>
+                </div>
+              </div>
+              <button onclick="copyToClipboard('rohitbmudigoudar@gmail.com', this)"
+                class="copy-btn p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-all text-xs flex items-center gap-1"
+                title="Copy email">
+                <i data-lucide="copy" class="w-4 h-4"></i>
+              </button>
+            </div>
+
+            <!-- Phone Card with Copy button -->
+            <div
+              class="p-5 rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-cyan-500/50 transition-all flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-cyan-500/10 text-cyan-400 flex items-center justify-center">
+                  <i data-lucide="phone" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="text-xs text-slate-400">Phone / WhatsApp</div>
+                  <a href="tel:+916360508638"
+                    class="text-sm font-semibold text-white hover:text-cyan-400 transition-colors font-mono">
+                    +91 6360508638
+                  </a>
+                </div>
+              </div>
+              <button onclick="copyToClipboard('+916360508638', this)"
+                class="copy-btn p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-all text-xs flex items-center gap-1"
+                title="Copy phone">
+                <i data-lucide="copy" class="w-4 h-4"></i>
+              </button>
+            </div>
+
+            <!-- Location Card -->
+            <div class="p-5 rounded-2xl bg-slate-900/60 border border-slate-800 flex items-center gap-3">
+              <div class="w-10 h-10 rounded-xl bg-purple-500/10 text-purple-400 flex items-center justify-center">
+                <i data-lucide="map-pin" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <div class="text-xs text-slate-400">Current Location</div>
+                <div class="text-sm font-semibold text-white">Mijar, Karnataka - 574225, India</div>
+              </div>
+            </div>
+
+            <!-- Social Links Grid -->
+            <div class="grid grid-cols-2 gap-3 pt-2">
+              <a href="https://www.linkedin.com/in/rohitbmudigoudar" target="_blank" rel="noopener noreferrer"
+                class="p-4 rounded-xl bg-slate-900/60 border border-slate-800 hover:border-blue-500/60 hover:bg-slate-800/80 transition-all flex items-center gap-3 group">
+                <i data-lucide="linkedin" class="w-5 h-5 text-blue-400 group-hover:scale-110 transition-transform"></i>
+                <div class="text-xs">
+                  <span class="text-slate-400 block">Professional</span>
+                  <span class="font-bold text-white group-hover:text-blue-400">LinkedIn Profile</span>
+                </div>
+              </a>
+              <a href="https://github.com/rohitbmudigoudar-maker" target="_blank" rel="noopener noreferrer"
+                class="p-4 rounded-xl bg-slate-900/60 border border-slate-800 hover:border-emerald-500/60 hover:bg-slate-800/80 transition-all flex items-center gap-3 group">
+                <i data-lucide="github" class="w-5 h-5 text-emerald-400 group-hover:scale-110 transition-transform"></i>
+                <div class="text-xs">
+                  <span class="text-slate-400 block">Code & Repos</span>
+                  <span class="font-bold text-white group-hover:text-emerald-400">GitHub Profile</span>
+                </div>
+              </a>
+            </div>
+
+          </div>
+
+          <!-- Right: Interactive Message Form -->
+          <div class="lg:col-span-7">
+            <div class="p-6 sm:p-8 rounded-3xl bg-slate-900/60 border border-slate-800 shadow-xl space-y-6">
+
+              <div class="space-y-1">
+                <h3 class="text-xl font-bold text-white">Send Me a Direct Message</h3>
+                <p class="text-xs sm:text-sm text-slate-400">Your message is securely stored directly in MongoDB database and immediately notifies me.</p>
+              </div>
+
+              <!-- Contact Form with Backend Validation -->
+              <form id="contactForm" class="space-y-4">
+                <!-- Honeypot anti-spam (hidden from real users) -->
+                <div class="hidden" style="display:none !important;" aria-hidden="true">
+                  <input type="text" name="hp_check" id="hp_check" tabindex="-1" autocomplete="off">
+                </div>
+
+                <!-- Live Notification Banner -->
+                <div id="formAlert" class="hidden p-4 rounded-xl text-xs sm:text-sm border transition-all"></div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div class="space-y-1">
+                    <label for="name" class="block text-xs font-mono text-slate-300">Your Full Name *</label>
+                    <input type="text" id="name" required placeholder="Recruiter / Collaborator Name"
+                      class="w-full px-4 py-2.5 rounded-xl bg-[#080d1a] border border-slate-800 text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:border-emerald-500 transition-colors">
+                  </div>
+                  <div class="space-y-1">
+                    <label for="senderEmail" class="block text-xs font-mono text-slate-300">Your Email Address *</label>
+                    <input type="email" id="senderEmail" required placeholder="name@company.com"
+                      class="w-full px-4 py-2.5 rounded-xl bg-[#080d1a] border border-slate-800 text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:border-emerald-500 transition-colors">
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div class="space-y-1">
+                    <label for="phone" class="block text-xs font-mono text-slate-300">Phone Number *</label>
+                    <input type="tel" id="phone" required placeholder="+91 98765 43210"
+                      class="w-full px-4 py-2.5 rounded-xl bg-[#080d1a] border border-slate-800 text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:border-emerald-500 transition-colors">
+                  </div>
+                  <div class="space-y-1">
+                    <label for="subject" class="block text-xs font-mono text-slate-300">Subject / Role *</label>
+                    <input type="text" id="subject" required value="Software Engineer Internship Inquiry"
+                      placeholder="e.g. Software Engineer Internship Discussion"
+                      class="w-full px-4 py-2.5 rounded-xl bg-[#080d1a] border border-slate-800 text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:border-emerald-500 transition-colors">
+                  </div>
+                </div>
+
+                <div class="space-y-1">
+                  <label for="message" class="block text-xs font-mono text-slate-300">Message *</label>
+                  <textarea id="message" rows="4" required
+                    placeholder="Hi Rohit, we saw your portfolio and would like to discuss an opportunity..."
+                    class="w-full px-4 py-2.5 rounded-xl bg-[#080d1a] border border-slate-800 text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:border-emerald-500 transition-colors resize-none"></textarea>
+                </div>
+
+                <div class="flex items-center gap-2 pt-1">
+                  <input type="checkbox" id="consent" checked
+                    class="w-4 h-4 rounded border-slate-800 bg-[#080d1a] text-emerald-500 focus:ring-emerald-500 focus:ring-offset-slate-900 cursor-pointer">
+                  <label for="consent" class="text-xs text-slate-400 cursor-pointer">
+                    I consent to having this website store my contact details to reply to my inquiry.
+                  </label>
+                </div>
+
+                <button type="submit" id="submitBtn"
+                  class="w-full py-3 px-6 rounded-xl font-semibold text-[#080d1a] bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-400 hover:shadow-lg hover:shadow-emerald-500/25 transition-all flex items-center justify-center gap-2 disabled:opacity-60 disabled:cursor-not-allowed">
+                  <i data-lucide="send" class="w-4 h-4" id="submitIcon"></i>
+                  <span id="submitText">Send Message</span>
+                </button>
+              </form>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer
+    class="border-t border-slate-800/80 py-10 px-4 sm:px-6 lg:px-8 text-center text-xs text-slate-500 relative z-10">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <span class="font-bold text-slate-300">Rohit Mudigoudar</span>
+        <span>&bull;</span>
+        <span>Information Science Engineer</span>
+      </div>
+      <div>
+        Designed & Built with modern HTML, Tailwind CSS & JavaScript &bull; 2026
+      </div>
+      <a href="#hero" class="text-emerald-400 hover:underline flex items-center gap-1">
+        Back to top <i data-lucide="arrow-up" class="w-3.5 h-3.5"></i>
+      </a>
+    </div>
+  </footer>
+
+
+  <!-- RESUME MODAL / PRINTABLE POPUP -->
+  <div id="resumeModal"
+    class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div
+      class="relative w-full max-w-3xl max-h-[90vh] bg-[#0e172a] border border-slate-800 rounded-3xl overflow-hidden flex flex-col shadow-2xl">
+
+      <!-- Modal Header -->
+      <div class="px-6 py-4 border-b border-slate-800 flex items-center justify-between bg-slate-900/60">
+        <div class="flex items-center gap-3">
+          <i data-lucide="file-text" class="w-5 h-5 text-emerald-400"></i>
+          <h3 class="font-bold text-white text-base">Resume Preview &bull; Rohit Mudigoudar</h3>
+        </div>
+        <div class="flex items-center gap-2">
+          <button onclick="window.print()"
+            class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-emerald-500 text-slate-950 hover:bg-emerald-400 transition-colors flex items-center gap-1.5"
+            title="Print or save as PDF">
+            <i data-lucide="printer" class="w-3.5 h-3.5"></i> Print / Save PDF
+          </button>
+          <button id="closeResumeModal"
+            class="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition-colors">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Modal Body (Printable Resume) -->
+      <div class="overflow-y-auto p-6 sm:p-8 space-y-6 text-slate-300 text-xs sm:text-sm printable-resume">
+
+        <!-- Header -->
+        <div class="border-b border-slate-700/80 pb-4 text-center">
+          <h2 class="text-2xl font-bold text-white uppercase tracking-wider">Rohit Mudigoudar</h2>
+          <p class="text-slate-400 mt-1">Mijar, Karnataka - 574225 | +91 6360508638 | rohitbmudigoudar@gmail.com</p>
+          <div class="flex items-center justify-center gap-4 mt-2 font-mono text-xs">
+            <a href="https://www.linkedin.com/in/rohitbmudigoudar" target="_blank"
+              class="text-cyan-400 hover:underline">LinkedIn</a>
+            <span>&bull;</span>
+            <a href="https://github.com/rohitbmudigoudar-maker" target="_blank"
+              class="text-emerald-400 hover:underline">GitHub</a>
+          </div>
+        </div>
+
+        <!-- Career Objective -->
+        <div>
+          <h4 class="font-bold text-white uppercase tracking-wide text-xs border-b border-slate-700 pb-1 mb-2">Career
+            Objective</h4>
+          <p class="text-slate-300 leading-relaxed text-xs">
+            Motivated Information Science Engineering student pursuing a B.E. degree in the 5th semester, with a strong
+            foundation in Java, Python, C, C++, web development, databases, and computer science concepts. Looking for
+            an internship to enhance technical and problem-solving abilities while gaining practical experience and
+            contributing to real-world software development projects.
+          </p>
+        </div>
+
+        <!-- Education -->
+        <div>
+          <h4 class="font-bold text-white uppercase tracking-wide text-xs border-b border-slate-700 pb-1 mb-3">Education
+          </h4>
+          <div class="space-y-3 text-xs">
+            <div class="flex justify-between items-start">
+              <div>
+                <strong class="text-white block">Alva’s Institute of Engineering and Technology, Mijar</strong>
+                <span class="text-slate-400">B.E. in Information Science Engineering</span>
+              </div>
+              <div class="text-right">
+                <span class="font-mono text-emerald-400 font-semibold block">CGPA: 7.67</span>
+                <span class="text-slate-500">2024 – Present</span>
+              </div>
+            </div>
+            <div class="flex justify-between items-start">
+              <div>
+                <strong class="text-white block">Oxford PU College, Nagarabetta, Muddebihal, Vijayapura</strong>
+                <span class="text-slate-400">Pre-University Course (PUC)</span>
+              </div>
+              <div class="text-right">
+                <span class="font-mono text-cyan-400 font-semibold block">Percentage: 89.99%</span>
+                <span class="text-slate-500">2024</span>
+              </div>
+            </div>
+            <div class="flex justify-between items-start">
+              <div>
+                <strong class="text-white block">Shree Jnanakshi Vidyanikethan High School, Erehosahalli,
+                  Harihar</strong>
+                <span class="text-slate-400">SSLC / 10th Standard</span>
+              </div>
+              <div class="text-right">
+                <span class="font-mono text-teal-400 font-semibold block">Percentage: 92.8%</span>
+                <span class="text-slate-500">2022</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skills -->
+        <div>
+          <h4 class="font-bold text-white uppercase tracking-wide text-xs border-b border-slate-700 pb-1 mb-2">Technical
+            Skills</h4>
+          <div class="grid grid-cols-2 gap-2 text-xs">
+            <div><strong class="text-slate-200">Programming:</strong> Java, Python, C, C++</div>
+            <div><strong class="text-slate-200">Web Technologies:</strong> HTML5, CSS3, JavaScript</div>
+            <div><strong class="text-slate-200">Databases:</strong> MySQL, NoSQL Databases</div>
+            <div><strong class="text-slate-200">Tools:</strong> VS Code, Git, GitHub</div>
+            <div><strong class="text-slate-200">Core Skills:</strong> DSA, OS, OOP, Problem Solving, Teamwork</div>
+          </div>
+        </div>
+
+        <!-- Projects -->
+        <div>
+          <h4 class="font-bold text-white uppercase tracking-wide text-xs border-b border-slate-700 pb-1 mb-2">Projects
+          </h4>
+          <div class="space-y-3 text-xs">
+            <div>
+              <div class="flex justify-between font-semibold text-white">
+                <span>Amazon Clone Website</span>
+                <span class="font-mono text-slate-400 text-[11px]">2026 | HTML, CSS, JavaScript</span>
+              </div>
+              <ul class="list-disc list-inside text-slate-400 space-y-0.5 mt-1">
+                <li>Developed a responsive e-commerce website inspired by Amazon using HTML, CSS, and JavaScript.</li>
+                <li>Designed product pages, navigation menus, search functionality, and interactive user interface
+                  components.</li>
+              </ul>
+            </div>
+            <div>
+              <div class="flex justify-between font-semibold text-white">
+                <span>Hospital Management System</span>
+                <span class="font-mono text-slate-400 text-[11px]">2025 | DBMS, NoSQL</span>
+              </div>
+              <ul class="list-disc list-inside text-slate-400 space-y-0.5 mt-1">
+                <li>Developed a database management system to organize and manage hospital-related information.</li>
+                <li>Designed and managed records for patients, doctors, appointments, and other hospital operations.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certifications -->
+        <div>
+          <h4 class="font-bold text-white uppercase tracking-wide text-xs border-b border-slate-700 pb-1 mb-2">
+            Certifications</h4>
+          <ul class="list-disc list-inside text-xs text-slate-300 space-y-1">
+            <li>Data Structures and Algorithms — Coursera (2025)</li>
+            <li>Operating Systems — Coursera (2025)</li>
+            <li>Introduction to NoSQL Databases — Coursera (2025)</li>
+          </ul>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- Toast Notification element -->
+  <div id="toast"
+    class="fixed bottom-6 right-6 z-50 hidden px-5 py-3 rounded-xl bg-slate-900 border border-emerald-500/80 text-white text-xs sm:text-sm font-medium shadow-2xl flex items-center gap-2 transform transition-all duration-300">
+    <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400"></i>
+    <span id="toastMsg">Action completed successfully</span>
+  </div>
+
+  <!-- Scripts -->
+  <!-- Three.js & TweenMax for 3D Interactive Warp Background -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/2.1.3/TweenMax.min.js"></script>
+  <script src="warp.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

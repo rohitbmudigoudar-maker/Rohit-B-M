@@ -1,0 +1,117 @@
+/* Custom Global Styles for Rohit's Portfolio */
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080d1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 9999px;
+  border: 2px solid #080d1a;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #10b981;
+}
+
+/* Glassmorphism Card Utility */
+.glass-card {
+  background: rgba(14, 23, 42, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(30, 41, 59, 0.7);
+}
+
+.glass-card:hover {
+  border-color: rgba(16, 185, 129, 0.4);
+}
+
+/* Glowing Border Transitions */
+.glow-on-hover {
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.glow-on-hover:hover {
+  box-shadow: 0 0 25px -5px rgba(16, 185, 129, 0.25);
+}
+
+/* Active Nav State */
+.nav-link.active {
+  color: #10b981;
+  background-color: rgba(30, 41, 59, 0.9);
+  font-weight: 600;
+}
+
+/* Resume Print Styles (A4 Clean Recruiter Format) */
+@media print {
+
+  /* Hide all website elements except the resume modal body */
+  body * {
+    visibility: hidden;
+  }
+
+  #resumeModal,
+  #resumeModal * {
+    visibility: visible;
+  }
+
+  #resumeModal {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: auto;
+    background: #ffffff !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    color: #1e293b !important;
+    box-shadow: none !important;
+  }
+
+  .printable-resume {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    max-height: none !important;
+    overflow: visible !important;
+    padding: 20mm !important;
+  }
+
+  .printable-resume h2,
+  .printable-resume h3,
+  .printable-resume h4,
+  .printable-resume strong {
+    color: #0f172a !important;
+  }
+
+  .printable-resume p,
+  .printable-resume span,
+  .printable-resume div,
+  .printable-resume li {
+    color: #334155 !important;
+  }
+
+  .printable-resume .text-cyan-400,
+  .printable-resume .text-emerald-400,
+  .printable-resume .text-teal-400 {
+    color: #0f766e !important;
+    font-weight: bold;
+  }
+
+  .printable-resume border-slate-700,
+  .printable-resume [class*="border-slate-"] {
+    border-color: #cbd5e1 !important;
+  }
+
+  /* Hide modal buttons and close icon when printing */
+  #resumeModal button,
+  #resumeModal .border-b {
+    display: none !important;
+  }
+}

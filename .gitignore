@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+server/node_modules/
+rohit-portfolio/node_modules/
+
+# Environment files
+.env
+server/.env
+*.env.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# System & Editor
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
